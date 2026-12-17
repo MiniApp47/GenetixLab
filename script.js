@@ -143,16 +143,13 @@ document.addEventListener("DOMContentLoaded", function () {
               name: "🔮 Plasma Static 🔮",
               farm: "The Gaz SÉLECTION 🇲🇦",
               type: "🔮 Plasma Static 🔮",
-              image: "Product24.png",
-              video: "Video24.mp4",
+              image: "Product2.png",
+              video: "Video2.mp4",
               description:
-                "🔮 TECHNOLOGIE PLASMA STATIC 🔮\n\n Strain disponible : Satzuma revenge \n Honey papay \n Rotten rainbow \n Meat grinder",
+                "🔮 TECHNOLOGIE PLASMA STATIC 🔮\n\n Strain disponible : BISCOTTI \n SUPER BOOF X LEMON \n CALIPPO X SUPER BOOF \n Mandarina OG x GMO",
               tarifs: [
-                { weight: "5g", price: 80.0 },
-                { weight: "10g", price: 140.0 },
-                { weight: "25g", price: 300.0 },
                 { weight: "50g", price: 500.0 },
-                { weight: "100g", price: 900.0 },
+                { weight: "100g", price: 950.0 },
               ],
             },
             /* {
@@ -318,6 +315,51 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // --- 💎 FRESH FROZEN (Séparés par Strain) 💎 ---
             {
+              id: "calippo x gmo",
+              name: "calippo x gmo 🧅",
+              farm: "The Gaz SÉLECTION 🇲🇦",
+              promoEligible: true,
+              type: "💎 Fresh Frozen 💎",
+              image: "ProductHBA.png",
+              video: "VideoHBA.mp4",
+              description:
+                "💎 QUALITÉ FRESH FROZEN 💎\n\nPRODUIT SEC ET CASSANT ⭐️⭐️⭐️⭐️⭐️ \n\n NEW DROP SAISON 2k27 🆕🆕🆕",
+              tarifs: [
+                { weight: "50g", price: 400.0 },
+                { weight: "100g", price: 750.0 },
+              ],
+            },
+            {
+              id: "lemon cherry gelato",
+              name: "lemon cherry gelato 🍋🍒",
+              farm: "The Gaz SÉLECTION 🇲🇦",
+              promoEligible: true,
+              type: "💎 Fresh Frozen 💎",
+              image: "ProductHBA.png",
+              video: "VideoHBA.mp4",
+              description:
+                "💎 QUALITÉ FRESH FROZEN 💎\n\nPRODUIT SEC ET CASSANT ⭐️⭐️⭐️⭐️⭐️ \n\n NEW DROP SAISON 2k27 🆕🆕🆕",
+              tarifs: [
+                { weight: "50g", price: 400.0 },
+                { weight: "100g", price: 750.0 },
+              ],
+            },
+            {
+              id: "honney banana",
+              name: "honney banana 🍌",
+              farm: "The Gaz SÉLECTION 🇲🇦",
+              promoEligible: true,
+              type: "💎 Fresh Frozen 💎",
+              image: "ProductHBA.png",
+              video: "VideoHBA.mp4",
+              description:
+                "💎 QUALITÉ FRESH FROZEN 💎\n\nPRODUIT SEC ET CASSANT ⭐️⭐️⭐️⭐️⭐️ \n\n NEW DROP SAISON 2k27 🆕🆕🆕",
+              tarifs: [
+                { weight: "50g", price: 400.0 },
+                { weight: "100g", price: 750.0 },
+              ],
+            },
+            /* {
               id: "💎 FRESH FROZEN",
               name: "💎 FRESH FROZEN",
               farm: "The Gaz SÉLECTION 🇲🇦",
@@ -335,7 +377,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100g", price: 800.0 },
                 { weight: "200g", price: 1500.0 },
               ],
-            },
+            }, */
             {
               id: "🍯 FROZEN",
               name: "🍯 FROZEN",
