@@ -786,7 +786,7 @@ document.addEventListener("DOMContentLoaded", function () {
               image: "ProductPS.png",
               video: "VideoPS.mp4",
               description:
-                "🔮 TECHNOLOGIE PLASMA STATIC 🔮\n La célèbre Runtz sublimée par la technologie Plasma. Un mélange sucré et gazeux foudroyant.\n\n⚠️ Pas pour les amateurs de fume ⛔️",
+                "🔮 TECHNOLOGIE PLASMA STATIC 🔮\n STRAIN DISPONIBLE : \n\n - CAPRI SUN  🌞 \n - ROSSO CORSA 🌹 \n - Z-UNCLE 🧠 \n - MAROCCAIN PEACH V2 🍑 \n - FRESCA MELÓN 🍈 \n\n La célèbre Runtz sublimée par la technologie Plasma. Un mélange sucré et gazeux foudroyant.\n\n⚠️ Pas pour les amateurs de fume ⛔️",
               tarifs: [
                 { weight: "5g", price: 70.0 },
                 { weight: "10g", price: 130.0 },
