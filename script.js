@@ -542,6 +542,54 @@ document.addEventListener("DOMContentLoaded", function () {
             }, */
             // --- 💎 Fresh Frozen 💎 (Séparés par Strain) 💎 ---
             {
+              id: "HONNEY PAPAYA",
+              name: "HONNEY PAPAYA 🥭",
+              farm: "FULLMELTFARM 🍶",
+              promoEligible: true,
+              type: "💎 Fresh Frozen 💎",
+              image: "ProductMZ.png",
+              video: "VideoMZ.mp4",
+              description:
+                  "💎 QUALITÉ FRESH FROZEN 💎\n\nPRODUIT SEC ET CASSANT ⭐️⭐️⭐️⭐️⭐️\n\nUne vague de papaye juteuse et de mangue sucrée. Un profil fruité, crémeux et parfaitement équilibré.\n\nNEW DROP 2026/27 ✨✨",
+              tarifs: [
+                { weight: "25g", price: 220.0 },
+                { weight: "50g", price: 400.0 },
+                { weight: "100g", price: 750.0 },
+              ],
+            },
+            {
+              id: "DOUBLE FORBIDENT FRUIT",
+              name: "DOUBLE FORBIDENT FRUIT 🍇🍒",
+              farm: "FULLMELTFARM 🍶",
+              promoEligible: true,
+              type: "💎 Fresh Frozen 💎",
+              image: "ProductMZ.png",
+              video: "VideoMZ.mp4",
+              description:
+                  "💎 QUALITÉ FRESH FROZEN 💎\n\nPRODUIT SEC ET CASSANT ⭐️⭐️⭐️⭐️⭐️\n\nUne vague de fruits rouges et de baies sauvages. Un profil fruité, acidulé et parfaitement équilibré.\n\nNEW DROP 2026/27 ✨✨",
+              tarifs: [
+                { weight: "25g", price: 220.0 },
+                { weight: "50g", price: 400.0 },
+                { weight: "100g", price: 750.0 },
+              ],
+            },
+            {
+              id: "MELLOW’Z",
+              name: "MELLOW’Z 🍑",
+              farm: "FULLMELTFARM 🍶",
+              promoEligible: true,
+              type: "💎 Fresh Frozen 💎",
+              image: "ProductMZ.png",
+              video: "VideoMZ.mp4",
+              description:
+                  "💎 QUALITÉ FRESH FROZEN 💎\n\nPRODUIT SEC ET CASSANT ⭐️⭐️⭐️⭐️⭐️\n\nUne vague de pêche juteuse et de nectarine sucrée. Un profil fruité, crémeux et parfaitement équilibré.\n\nNEW DROP 2026/27 ✨✨",
+              tarifs: [
+                { weight: "25g", price: 220.0 },
+                { weight: "50g", price: 400.0 },
+                { weight: "100g", price: 750.0 },
+              ],
+            },
+           /*  {
               id: "FROSTED ACAI 🍋",
               name: "FROSTED ACAI 🍋",
               farm: "FULLMELTFARM 🍶",
@@ -616,7 +664,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100g", price: 700.0 },
                 { weight: "200g", price: 1350.0 },
               ],
-            },
+            }, */
             // --- ⚡️ DOUBLE STATIC (Séparés par Strain) ⚡️ ---
             /* {
               id: "BLACK PAPAYA 🥭🍩",
